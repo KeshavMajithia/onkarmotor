@@ -40,24 +40,24 @@ const Footer = () => {
             <h3 className="font-display text-lg font-semibold">Contact Us</h3>
             <div className="flex flex-col gap-3">
               <a
-                href="tel:+919876543210"
+                href="tel:+918800567666"
                 className="flex items-center gap-2 text-secondary/70 transition-colors hover:text-primary"
               >
                 <Phone className="h-4 w-4 text-primary" />
-                +91 98765 43210
+                +91 88005 67666
               </a>
               <a
-                href="mailto:info@onkarmotor.com"
+                href="mailto:onkarsinghtaneja@gmail.com"
                 className="flex items-center gap-2 text-secondary/70 transition-colors hover:text-primary"
               >
                 <Mail className="h-4 w-4 text-primary" />
-                info@onkarmotor.com
+                onkarsinghtaneja@gmail.com
               </a>
               <div className="flex items-start gap-2 text-secondary/70">
                 <MapPin className="h-4 w-4 mt-0.5 text-primary" />
                 <span>
-                  123 Auto Market Road,<br />
-                  New Delhi, India - 110001
+                  Plot #283, Sector-28, DLF Phase-IV,<br />
+                  Gurugram-122001, Haryana, India
                 </span>
               </div>
             </div>

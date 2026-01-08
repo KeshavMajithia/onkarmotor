@@ -34,9 +34,8 @@ const Header = () => {
               <Link
                 key={link.href}
                 to={link.href}
-                className={`font-medium transition-colors hover:text-primary ${
-                  isActive(link.href) ? "text-primary" : "text-foreground/80"
-                }`}
+                className={`font-medium transition-colors hover:text-primary ${isActive(link.href) ? "text-primary" : "text-foreground/80"
+                  }`}
               >
                 {link.label}
               </Link>
@@ -45,9 +44,9 @@ const Header = () => {
 
           {/* CTA Button */}
           <div className="hidden items-center gap-4 md:flex">
-            <a href="tel:+919876543210" className="flex items-center gap-2 text-sm font-medium">
+            <a href="tel:+918800567666" className="flex items-center gap-2 text-sm font-medium">
               <Phone className="h-4 w-4 text-primary" />
-              +91 98765 43210
+              +91 88005 67666
             </a>
             <Button asChild>
               <Link to="/contact">Get Quote</Link>
@@ -72,17 +71,16 @@ const Header = () => {
                 <Link
                   key={link.href}
                   to={link.href}
-                  className={`font-medium transition-colors hover:text-primary ${
-                    isActive(link.href) ? "text-primary" : "text-foreground/80"
-                  }`}
+                  className={`font-medium transition-colors hover:text-primary ${isActive(link.href) ? "text-primary" : "text-foreground/80"
+                    }`}
                   onClick={() => setMobileMenuOpen(false)}
                 >
                   {link.label}
                 </Link>
               ))}
-              <a href="tel:+919876543210" className="flex items-center gap-2 font-medium">
+              <a href="tel:+918800567666" className="flex items-center gap-2 font-medium">
                 <Phone className="h-4 w-4 text-primary" />
-                +91 98765 43210
+                +91 88005 67666
               </a>
               <Button asChild className="w-full">
                 <Link to="/contact" onClick={() => setMobileMenuOpen(false)}>

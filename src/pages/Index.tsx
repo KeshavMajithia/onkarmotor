@@ -179,7 +179,7 @@ const Index = () => {
               </Link>
             </Button>
             <Button size="lg" variant="outline" asChild className="border-primary/50 bg-transparent text-primary hover:bg-primary/10">
-              <a href="tel:+919876543210">Call: +91 98765 43210</a>
+              <a href="tel:+918800567666">Call: +91 88005 67666</a>
             </Button>
           </div>
         </div>

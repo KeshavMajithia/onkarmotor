@@ -123,7 +123,7 @@ const QuoteModal = ({ open, onOpenChange, car }: QuoteModalProps) => {
               type="tel"
               value={formData.phone}
               onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-              placeholder="+91 98765 43210"
+              placeholder="+91 88005 67666"
               required
             />
           </div>

@@ -211,14 +211,14 @@ const CarDetails = () => {
                 </Button>
                 <div className="grid grid-cols-2 gap-3">
                   <Button variant="outline" size="lg" asChild>
-                    <a href="tel:+919876543210">
+                    <a href="tel:+918800567666">
                       <Phone className="mr-2 h-4 w-4" />
                       Call Now
                     </a>
                   </Button>
                   <Button variant="outline" size="lg" asChild>
                     <a
-                      href={`https://wa.me/919876543210?text=Hi, I'm interested in the ${car.company} ${car.model} (${car.year}) listed on your website.`}
+                      href={`https://wa.me/918800567666?text=Hi, I'm interested in the ${car.company} ${car.model} (${car.year}) listed on your website.`}
                       target="_blank"
                       rel="noopener noreferrer"
                     >

@@ -81,21 +81,21 @@ const Contact = () => {
     {
       icon: Phone,
       title: "Phone",
-      content: "+91 98765 43210",
-      link: "tel:+919876543210",
-      secondary: "+91 98765 43211",
-      secondaryLink: "tel:+919876543211",
+      content: "+91 88005 67666",
+      link: "tel:+918800567666",
+      secondary: "+91 98116 19927",
+      secondaryLink: "tel:+919811619927",
     },
     {
       icon: Mail,
       title: "Email",
-      content: "info@onkarmotor.com",
-      link: "mailto:info@onkarmotor.com",
+      content: "onkarsinghtaneja@gmail.com",
+      link: "mailto:onkarsinghtaneja@gmail.com",
     },
     {
       icon: MapPin,
       title: "Address",
-      content: "123 Auto Market Road, New Delhi, India - 110001",
+      content: "Plot #283, Sector-28, DLF Phase-IV, Gurugram-122001, Haryana, India",
     },
     {
       icon: Clock,
@@ -161,7 +161,7 @@ const Contact = () => {
                       onChange={(e) =>
                         setFormData({ ...formData, phone: e.target.value })
                       }
-                      placeholder="+91 98765 43210"
+                      placeholder="+91 88005 67666"
                       required
                     />
                   </div>
@@ -279,7 +279,7 @@ const Contact = () => {
                   </div>
                   <Button asChild className="bg-success hover:bg-success/90">
                     <a
-                      href="https://wa.me/919876543210?text=Hi, I'm interested in buying a car from Onkar Motor."
+                      href="https://wa.me/918800567666?text=Hi, I'm interested in buying a car from Onkar Motor."
                       target="_blank"
                       rel="noopener noreferrer"
                     >
